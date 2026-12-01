@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-30",
-  "cycle": 84,
+  "date": "2026-12-01",
+  "cycle": 85,
   "lines": [
-    "Late rain on the moss,",
-    "a pale cap lifts through the leaves,",
-    "the grove keeps its count"
+    "first frost on the log",
+    "a cap breathes beneath the snow",
+    "spores count the year's end"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-11-29T21:57:59.071Z"
+  "generated_at": "2026-12-01T05:17:54.960Z"
 }
