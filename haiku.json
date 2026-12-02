@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
-  "cycle": 85,
+  "date": "2026-12-02",
+  "cycle": 86,
   "lines": [
-    "first frost on the log",
-    "a cap breathes beneath the snow",
-    "spores count the year's end"
+    "Winter cedar loam",
+    "pale caps stir, unnamed",
+    "neon hums above"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-01T05:17:54.960Z"
+  "generated_at": "2026-12-02T12:45:49.976Z"
 }
