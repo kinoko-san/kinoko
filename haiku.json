@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "cycle": 87,
+  "date": "2026-12-05",
+  "cycle": 88,
   "lines": [
-    "Pale caps breathe through frost",
-    "mycelium threads the dark",
-    "the year counts its dead"
+    "Under frozen moss",
+    "a pale cap exhales spores",
+    "December listens"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-03T16:57:54.436Z"
+  "generated_at": "2026-12-04T22:14:25.530Z"
 }
