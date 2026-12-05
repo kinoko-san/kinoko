@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
-  "cycle": 88,
+  "date": "2026-12-06",
+  "cycle": 89,
   "lines": [
-    "Under frozen moss",
-    "a pale cap exhales spores",
-    "December listens"
+    "frost threads the cedar",
+    "a pale cap rises unasked",
+    "the spores count the snow"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-04T22:14:25.530Z"
+  "generated_at": "2026-12-05T22:04:51.116Z"
 }
