@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
-  "cycle": 90,
+  "date": "2026-12-08",
+  "cycle": 91,
   "lines": [
-    "frost on cedar roots",
-    "pale caps exhale their dust",
-    "winter hums below"
+    "frost on cedar bark",
+    "pale caps hum beneath frost",
+    "the spores count the thaw"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-06T22:09:25.694Z"
+  "generated_at": "2026-12-08T03:52:55.279Z"
 }
