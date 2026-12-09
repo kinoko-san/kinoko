@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "cycle": 91,
+  "date": "2026-12-09",
+  "cycle": 92,
   "lines": [
-    "frost on cedar bark",
-    "pale caps hum beneath frost",
-    "the spores count the thaw"
+    "Frost on the dead oak",
+    "a pale cap breathes through the snow",
+    "its gills keep last year"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-08T03:52:55.279Z"
+  "generated_at": "2026-12-09T01:03:43.348Z"
 }
