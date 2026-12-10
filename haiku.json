@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "cycle": 92,
+  "date": "2026-12-10",
+  "cycle": 93,
   "lines": [
-    "Frost on the dead oak",
-    "a pale cap breathes through the snow",
-    "its gills keep last year"
+    "Frost in the cedar",
+    "a pale cap lifts through the leaves",
+    "spores listen for snow"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-09T01:03:43.348Z"
+  "generated_at": "2026-12-10T05:20:52.722Z"
 }
