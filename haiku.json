@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
-  "cycle": 93,
+  "date": "2026-12-11",
+  "cycle": 94,
   "lines": [
-    "Frost in the cedar",
-    "a pale cap lifts through the leaves",
-    "spores listen for snow"
+    "White frost on cedar,",
+    "the gills keep a sleeping rain;",
+    "the year counts its dead."
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-10T05:20:52.722Z"
+  "generated_at": "2026-12-11T07:23:05.020Z"
 }
