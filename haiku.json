@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "cycle": 95,
+  "date": "2026-12-13",
+  "cycle": 96,
   "lines": [
-    "Frost on cedar duff",
-    "a pale cap pushes through snow",
-    "the forest keeps time"
+    "under the cedar",
+    "pale cap rises through the snow",
+    "it counts the hours"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-12T07:18:50.487Z"
+  "generated_at": "2026-12-13T05:45:16.039Z"
 }
