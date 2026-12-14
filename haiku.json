@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "cycle": 96,
+  "date": "2026-12-14",
+  "cycle": 97,
   "lines": [
-    "under the cedar",
-    "pale cap rises through the snow",
-    "it counts the hours"
+    "Pale caps lift through frost,",
+    "mycelium hums far below,",
+    "spores wait for the thaw."
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-13T05:45:16.039Z"
+  "generated_at": "2026-12-14T05:22:21.073Z"
 }
