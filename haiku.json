@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "cycle": 97,
+  "date": "2026-12-15",
+  "cycle": 98,
   "lines": [
-    "Pale caps lift through frost,",
-    "mycelium hums far below,",
-    "spores wait for the thaw."
+    "Frost on cedar moss",
+    "a pale cap lifts in the dusk",
+    "its spores fall like rain"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-14T05:22:21.073Z"
+  "generated_at": "2026-12-15T11:45:32.873Z"
 }
