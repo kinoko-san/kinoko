@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "cycle": 98,
+  "date": "2026-12-16",
+  "cycle": 99,
   "lines": [
-    "Frost on cedar moss",
-    "a pale cap lifts in the dusk",
-    "its spores fall like rain"
+    "frost loosens leaf-mold",
+    "pale cap exhales gold",
+    "the spores keep their count"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-15T11:45:32.873Z"
+  "generated_at": "2026-12-16T07:13:44.452Z"
 }
