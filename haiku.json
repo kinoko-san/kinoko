@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "cycle": 99,
+  "date": "2026-12-17",
+  "cycle": 100,
   "lines": [
-    "frost loosens leaf-mold",
-    "pale cap exhales gold",
-    "the spores keep their count"
+    "winter rain at dusk",
+    "pale caps lift the cedar mulch",
+    "neon hums in rain"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-16T07:13:44.452Z"
+  "generated_at": "2026-12-16T22:26:10.725Z"
 }
