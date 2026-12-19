@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "cycle": 102,
+  "date": "2026-12-20",
+  "cycle": 103,
   "lines": [
-    "snow melts on the log",
-    "a pale cap exhales its dust",
-    "the year rots softly"
+    "Frost on cedar roots",
+    "a pale cap splits the white crust,",
+    "the wood keeps its count"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-18T19:21:42.654Z"
+  "generated_at": "2026-12-19T18:57:48.932Z"
 }
