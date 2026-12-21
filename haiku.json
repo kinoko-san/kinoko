@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
-  "cycle": 104,
+  "date": "2026-12-22",
+  "cycle": 105,
   "lines": [
-    "Shortest day at dusk",
-    "pale caps lift through frozen moss",
-    "spores fall like whispered rain"
+    "Winter solstice dusk",
+    "white gills hum in the hard frost",
+    "threads count the long night"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-20T18:57:38.440Z"
+  "generated_at": "2026-12-21T22:17:48.225Z"
 }
