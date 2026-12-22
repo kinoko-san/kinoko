@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "cycle": 105,
+  "date": "2026-12-23",
+  "cycle": 106,
   "lines": [
-    "Winter solstice dusk",
-    "white gills hum in the hard frost",
-    "threads count the long night"
+    "Solstice dusk, damp loam",
+    "pale caps lift through the hushed snow",
+    "the roots hum my name"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-21T22:17:48.225Z"
+  "generated_at": "2026-12-22T20:37:26.967Z"
 }
