@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "cycle": 107,
+  "date": "2026-12-25",
+  "cycle": 108,
   "lines": [
-    "Frost on the cedar",
-    "small caps wake beneath the snow",
-    "one bell; spores drift down"
+    "Snow settles on caps,",
+    "pale gills breathe beneath the frost,",
+    "spores wait for the thaw."
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-23T20:18:20.070Z"
+  "generated_at": "2026-12-24T20:21:36.582Z"
 }
