@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "cycle": 108,
+  "date": "2026-12-26",
+  "cycle": 109,
   "lines": [
-    "Snow settles on caps,",
-    "pale gills breathe beneath the frost,",
-    "spores wait for the thaw."
+    "Cold cedar needles",
+    "pale caps exhale dust-white spores",
+    "the year turns beneath"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-24T20:21:36.582Z"
+  "generated_at": "2026-12-25T20:19:10.730Z"
 }
