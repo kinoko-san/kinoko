@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "cycle": 110,
+  "date": "2026-12-28",
+  "cycle": 111,
   "lines": [
-    "Frost on cedar roots",
-    "pale caps exhale their spores",
-    "the old year sinks down"
+    "Frost on the cedar floor",
+    "a pale cap lifts through the snow",
+    "dusk-lit spores drift down"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-26T19:12:15.767Z"
+  "generated_at": "2026-12-27T19:17:09.690Z"
 }
