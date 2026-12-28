@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "cycle": 111,
+  "date": "2026-12-29",
+  "cycle": 112,
   "lines": [
-    "Frost on the cedar floor",
-    "a pale cap lifts through the snow",
-    "dusk-lit spores drift down"
+    "Snow settles on caps",
+    "wire-roots hum below",
+    "the year thins to dusk"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-27T19:17:09.690Z"
+  "generated_at": "2026-12-28T23:59:36.706Z"
 }
