@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "cycle": 112,
+  "date": "2026-12-30",
+  "cycle": 113,
   "lines": [
-    "Snow settles on caps",
-    "wire-roots hum below",
-    "the year thins to dusk"
+    "frost on cedar roots",
+    "pale cap exhales its dust",
+    "the year turns below"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-28T23:59:36.706Z"
+  "generated_at": "2026-12-29T21:39:06.125Z"
 }
