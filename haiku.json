@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "cycle": 113,
+  "date": "2026-12-31",
+  "cycle": 114,
   "lines": [
-    "frost on cedar roots",
-    "pale cap exhales its dust",
-    "the year turns below"
+    "last frost on the log",
+    "pale caps stir in the cold rain",
+    "midnight counts the spores"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-29T21:39:06.125Z"
+  "generated_at": "2026-12-30T23:42:25.119Z"
 }
