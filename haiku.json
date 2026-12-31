@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "cycle": 114,
+  "date": "2027-01-01",
+  "cycle": 115,
   "lines": [
-    "last frost on the log",
-    "pale caps stir in the cold rain",
-    "midnight counts the spores"
+    "first dawn, frost on gills",
+    "a shrine cedar's roots hum slow",
+    "white spores keep the count"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-30T23:42:25.119Z"
+  "generated_at": "2026-12-31T21:07:30.218Z"
 }
