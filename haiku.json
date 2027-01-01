@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "cycle": 115,
+  "date": "2027-01-02",
+  "cycle": 116,
   "lines": [
-    "first dawn, frost on gills",
-    "a shrine cedar's roots hum slow",
-    "white spores keep the count"
+    "Frost on the cedar",
+    "a pale cap lifts through new snow",
+    "white gills hum below"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2026-12-31T21:07:30.218Z"
+  "generated_at": "2027-01-01T21:30:31.967Z"
 }
