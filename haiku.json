@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-02",
-  "cycle": 116,
+  "date": "2027-01-03",
+  "cycle": 117,
   "lines": [
-    "Frost on the cedar",
-    "a pale cap lifts through new snow",
-    "white gills hum below"
+    "Under cedar snow",
+    "a pale cap exhales its dust",
+    "the year turns in rot"
   ],
   "source": "claude:claude-haiku-5-5",
-  "generated_at": "2027-01-01T21:30:31.967Z"
+  "generated_at": "2027-01-02T19:45:35.161Z"
 }
